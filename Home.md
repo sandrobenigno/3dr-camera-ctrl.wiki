@@ -220,7 +220,7 @@ a virtual servo, i.e. those messages do reflect the status of every
 single output channel from the Flight Control.
 
 Take a look at the most important piece of code from the file
-"`MAVcomm.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/MAVcomm.h>`__\ ":
+`MAVcomm.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/MAVcomm.h>`:
 
     case MAVLINK_MSG_ID_RC_CHANNELS_RAW: //RC INPUT BYPASSED BY APM:
         {
@@ -242,7 +242,7 @@ set it back to "0".
 
 By default, the code above is using the RC8 from the Flight Control. It
 is defined on the file
-"`__defines.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/__defines.h>`"
+`__defines.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/__defines.h>`
 like shown here:
 
 
