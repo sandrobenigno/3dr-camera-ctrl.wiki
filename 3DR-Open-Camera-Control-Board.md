@@ -170,13 +170,11 @@ The CHDK PTP interface is described below:
 
 ![USB Connector Types](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/USB_plugs.jpg)
 
-Computer Wiring - Table Tests and Firmware Uploading
-====================================================
+## Computer Wiring - Table Tests and Firmware Uploading
 
 ![Computer Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/TableTestWiring.jpg)
 
-Flight Control Wiring - Aerial Photography
-==========================================
+## Flight Control Wiring - Aerial Photography
 
 ![Flight Control Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/BasicWiring.jpg)
 
@@ -208,22 +206,18 @@ Step 4: Copy the file geoshot.lua to camera's SD card (folder:
 Step 5: While the Flight Control board is connected to MissionPlanner,
 do set the shutter just like here:
 
-.. image:: ../../../images/Shutter_Setup.jpg
-    :target: ../_images/Shutter_Setup.jpg
+![Shutter Setup](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Shutter_Setup.jpg)
 
 Step 6: Test shooting
 
-.. image:: ../../../images/maps.jpg
-    :target: ../_images/maps.jpg
+![Test Shooting](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/maps.jpg)
 
 After that... any other command should work... because it acts just like
 a servo.
 
-Contact Closure - Example: Canon XTi
-====================================
+## Contact Closure - Example: Canon XTi
 
-.. image:: ../../../images/ContactClosureWiring.jpg
-    :target: ../_images/ContactClosureWiring.jpg
+![Contact Closure](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/ContactClosureWiring.jpg)
 
 ## MAVLink Detailed
 
