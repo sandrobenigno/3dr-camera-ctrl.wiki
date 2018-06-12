@@ -1,5 +1,5 @@
 
-# Open Camera Control Board
+# OpenCCB
 
 The Open Camera Control Board (OpenCCB) is a camera remote control
 interface for aerial photography. 
