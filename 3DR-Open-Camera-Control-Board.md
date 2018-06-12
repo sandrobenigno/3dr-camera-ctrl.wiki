@@ -11,6 +11,7 @@ Digital IO, Analog IO, Optocoupled IO, etc.
 
 Overview
 ========
+![3DR-CCB](https://github.com/sandrobenigno/3dr-camera-ctrl/master/images/Persp_sml.jpg)
 
 .. image:: ../master/images/Persp_sml.jpg
     :target: ../master/images/Persp_sml.jpg
