@@ -12,8 +12,8 @@ Digital IO, Analog IO, Optocoupled IO, etc.
 Overview
 ========
 
-.. image:: ../../images/Persp_sml.jpg
-    :target: ../../images/Persp_sml.jpg
+.. image:: ../images/Persp_sml.jpg
+    :target: ../images/Persp_sml.jpg
 
 The main camera control protocol used is known as PTP (Picture Transfer
 Protocol), which was originally standardized as PIMA 15740:2000, ISO
