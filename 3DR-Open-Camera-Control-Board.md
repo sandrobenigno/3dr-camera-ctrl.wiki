@@ -29,13 +29,10 @@ The CHDK PTP interface is described below:
 
 ![Diagram](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Diagram_MAVPTP.jpg)
     
-.. _common-camera-control-board_port_mapping:
-
 ## Port Mapping
 
 ![Port Mapping](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Ports.jpg)
 
-.. raw:: html
 
    <table border="0" class="docutils">
    <tbody>
