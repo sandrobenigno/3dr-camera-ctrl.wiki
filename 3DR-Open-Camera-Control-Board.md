@@ -188,12 +188,9 @@ Step 1: Set your Arduino SketchBook path to the main folder
 
 Step 2: Select the sketch "ArduCAMPTP_CHDK_APM26"
 
-.. note::
 
-   If you want the camera showing lenses when connected, you need to
-   change the file \__defines.h by setting AUTOSTART to 1, like here:
-
-   ::
+If you want the camera showing lenses when connected, you need to
+change the file \__defines.h by setting AUTOSTART to 1, like here:
 
        #define AUTOSTART 1 //Expose lens on start (Start on Record Mode)
 
@@ -218,8 +215,8 @@ a servo.
 
 ![Contact Closure](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/ContactClosureWiring.jpg)
 
-## MAVLink Detailed
 
+## MAVLink Detailed
 
 Currently, the code is using RC Channels from MAVLink. It does work like
 a virtual servo, i.e. those messages do reflect the status of every
@@ -227,8 +224,6 @@ single output channel from the Flight Control.
 
 Take a look at the most important piece of code from the file
 "`MAVcomm.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/MAVcomm.h>`__\ ":
-
-.. code-block:: cpp
 
     case MAVLINK_MSG_ID_RC_CHANNELS_RAW: //RC INPUT BYPASSED BY APM:
         {
@@ -238,10 +233,8 @@ Take a look at the most important piece of code from the file
         drone_chan[3] = mavlink_msg_rc_channels_raw_get_chan8_raw(&msg);
         }
 
-The triggering is flagged by this small piece of code from the same
-file:
+The triggering is flagged by this small piece of code from the same file:
 
-.. code-block:: cpp
 
     #ifdef DRONE_OUT
               if(cam_ctrl_state.shot  1500)) cam_ctrl_state.shot = 1;
@@ -252,10 +245,9 @@ set it back to "0".
 
 By default, the code above is using the RC8 from the Flight Control. It
 is defined on the file
-"`_\_defines.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/__defines.h>`__\ "
+"`__defines.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/__defines.h>`"
 like shown here:
 
-.. code-block:: cpp
 
     //Define what FC OUT channel is the trigger
 
@@ -263,7 +255,6 @@ like shown here:
 
 The shooting function uses some Attitude data as well:
 
-.. code-block:: cpp
 
     case MAVLINK_MSG_ID_ATTITUDE:
     {
@@ -291,7 +282,7 @@ The shooting function uses some Attitude data as well:
 
 That function does send attitude and GPS data to a file on the camera's
 SD card. It does call and communicate with the camera through a local
-`CHDK script <https://github.com/sandrobenigno/3dr-camera-ctrl/tree/master/CHDK/SCRIPTS>`__.
+`CHDK script <https://github.com/sandrobenigno/3dr-camera-ctrl/tree/master/CHDK/SCRIPTS>`.
 
 In order to make it work fully, the Flight Control should implement
 specific messages for the whole set of functions that the board will
@@ -299,7 +290,6 @@ translate into setup and triggering. You can see here the suggested
 entries, though it could be expressed in many other ways on a future
 implementation:
 
-.. code-block:: cpp
 
     case MAVLINK_MSG_ID_DIGICAM_CONTROL: //MAV_CMD_DO_DIGICAM_CONTROL:
     {
