@@ -168,20 +168,19 @@ The CHDK PTP interface is described below:
 
 ## USB Connector Types
 
+
 ![USB Connector Types](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/USB_plugs.jpg)
+
 
 ## Computer Wiring - Table Tests and Firmware Uploading
 
 ![Computer Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/TableTestWiring.jpg)
 
+
 ## Flight Control Wiring - Aerial Photography
 
 ![Flight Control Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/BasicWiring.jpg)
 
-The firmware can be found `here on GitHub <https://github.com/sandrobenigno/3dr-camera-ctrl>`__.
-
-There is also a `zip file <https://github.com/sandrobenigno/3dr-camera-ctrl/archive/master.zip>`__
-of the repository.
 
 After getting the source code, just follow the steps below:
 
