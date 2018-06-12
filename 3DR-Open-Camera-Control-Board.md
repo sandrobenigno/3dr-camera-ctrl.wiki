@@ -1,7 +1,5 @@
 
-==================================
-Open Camera Control Board
-==================================
+# Open Camera Control Board
 
 The Open Camera Control Board (OpenCCB) is a camera remote control
 interface for aerial photography. 
@@ -9,12 +7,9 @@ It has :ref:`many features <common-camera-control-board_port_mapping>`,
 including: FTDI USB/UART adapter, USB HOST,
 Digital IO, Analog IO, Optocoupled IO, etc.
 
-Overview
-========
-![3DR-CCB](https://github.com/sandrobenigno/3dr-camera-ctrl/master/images/Persp_sml.jpg)
+## Overview
 
-.. image:: ../master/images/Persp_sml.jpg
-    :target: ../master/images/Persp_sml.jpg
+![3DR-CCB](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Persp_sml.jpg)
 
 The main camera control protocol used is known as PTP (Picture Transfer
 Protocol), which was originally standardized as PIMA 15740:2000, ISO
@@ -32,17 +27,13 @@ models.
 
 The CHDK PTP interface is described below:
 
-.. image:: ../images/Diagram_MAVPTP.jpg
-    :target: ../Diagram_MAVPTP.jpg
-
+![Diagram](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Diagram_MAVPTP.jpg)
     
 .. _common-camera-control-board_port_mapping:
 
-Port Mapping
-============
+## Port Mapping
 
-.. image:: ../../../images/Ports.jpg
-    :target: ../_images/Ports.jpg
+![Port Mapping](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/Ports.jpg)
 
 .. raw:: html
 
@@ -114,8 +105,6 @@ Port Mapping
    </tbody>
    </table>
 
-
-
    <table border="0" class="docutils">
    <tbody>
    <tr>
@@ -177,23 +166,19 @@ Port Mapping
 
 
 
-USB Connector Types
-===================
+## USB Connector Types
 
-.. image:: ../../../images/USB_plugs.jpg
-    :target: ../_images/USB_plugs.jpg
+![USB Connector Types](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/USB_plugs.jpg)
 
 Computer Wiring - Table Tests and Firmware Uploading
 ====================================================
 
-.. image:: ../../../images/TableTestWiring.jpg
-    :target: ../_images/TableTestWiring.jpg
+![Computer Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/TableTestWiring.jpg)
 
 Flight Control Wiring - Aerial Photography
 ==========================================
 
-.. image:: ../../../images/BasicWiring.jpg
-    :target: ../_images/BasicWiring.jpg
+![Flight Control Wiring](https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/images/BasicWiring.jpg)
 
 The firmware can be found `here on GitHub <https://github.com/sandrobenigno/3dr-camera-ctrl>`__.
 
@@ -240,8 +225,8 @@ Contact Closure - Example: Canon XTi
 .. image:: ../../../images/ContactClosureWiring.jpg
     :target: ../_images/ContactClosureWiring.jpg
 
-MAVLink Detailed
-================
+## MAVLink Detailed
+
 
 Currently, the code is using RC Channels from MAVLink. It does work like
 a virtual servo, i.e. those messages do reflect the status of every
