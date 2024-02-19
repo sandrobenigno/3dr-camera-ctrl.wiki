@@ -223,18 +223,18 @@ Take a look at the most important piece of code from the file
 `MAVcomm.h <https://github.com/sandrobenigno/3dr-camera-ctrl/blob/master/ArduCAMPTP_CHDK_APM26/MAVcomm.h>`:
 
     case MAVLINK_MSG_ID_RC_CHANNELS_RAW: //RC INPUT BYPASSED BY APM:
-        {
+    {
         drone_chan[0] = mavlink_msg_rc_channels_raw_get_chan5_raw(&msg);
         drone_chan[1] = mavlink_msg_rc_channels_raw_get_chan6_raw(&msg);
         drone_chan[2] = mavlink_msg_rc_channels_raw_get_chan7_raw(&msg);
         drone_chan[3] = mavlink_msg_rc_channels_raw_get_chan8_raw(&msg);
-        }
+    }
 
 The triggering is flagged by this small piece of code from the same file:
 
 
     #ifdef DRONE_OUT
-              if(cam_ctrl_state.shot  1500)) cam_ctrl_state.shot = 1;
+        if(cam_ctrl_state.shot <= 0 && (drone_servo[DRONE_OUT] > 1500)) cam_ctrl_state.shot = 1;
     #endif
 
 The flag "cam_ctrl_state.shot" is set to "1" so the board can shot and
